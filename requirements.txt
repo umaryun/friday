@@ -1,0 +1,10 @@
+google-genai
+fastapi
+uvicorn[standard]
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+websockets
+ddgs
+certifi
+mcp
