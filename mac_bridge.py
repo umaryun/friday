@@ -7,7 +7,6 @@ import uuid
 from fastapi import WebSocket
 import cloud_tools
 
-
 class MacBridge:
     def __init__(self):
         self.ws: WebSocket | None = None
